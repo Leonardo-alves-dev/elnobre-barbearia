@@ -5,6 +5,7 @@ Site institucional desenvolvido para a **Elnobre Barbearia**, com o objetivo de 
 ## 🌐 Demonstração
 
 [Acessar o site](https://elnobre-barbearia-demo.netlify.app/)
+<img width="1893" height="839" alt="image" src="https://github.com/user-attachments/assets/d05c11c3-a968-4409-90e9-598e97850a72" />
 
 ## 📌 Sobre o projeto
 
