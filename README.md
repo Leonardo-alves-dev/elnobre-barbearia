@@ -30,8 +30,8 @@ O site foi desenvolvido para proporcionar uma boa experiência de navegação em
 
 ## 👨‍💻 Desenvolvimento
 
-Projeto desenvolvido pela **LWG Solutions**, especializada em desenvolvimento de sites e soluções digitais para empresas.
+Projeto desenvolvido pelo **Leonardo Cosme**, especializado em desenvolvimento de sites e soluções digitais para empresas.
 
 ---
 
-**LWG Solutions** | Transformando negócios por meio da tecnologia.
+Transformando negócios por meio da tecnologia.
